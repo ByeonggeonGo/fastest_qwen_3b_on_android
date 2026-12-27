@@ -288,8 +288,10 @@ note/improvements.md     measurements, open ideas, rejected experiments
 - **Qwen2 architecture only**, with a context of 2,048 tokens.
 - No side-by-side benchmark with other engines (llama.cpp, MNN and others) has been run on this phone yet.
 
-## Model license
+## License
 
-The weights are not part of this repository. Qwen2.5-3B-Instruct is published by Alibaba Cloud under the
+The code is released under the [MIT License](LICENSE): use, change and redistribute it freely, also commercially.
+
+The model weights are not part of this repository and have their own terms. Qwen2.5-3B-Instruct is published by Alibaba Cloud under the
 [Qwen Research License](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct/blob/main/LICENSE), which allows
 non-commercial use only. A converted `.g8` file is a derivative of those weights, so the same terms apply to it.
