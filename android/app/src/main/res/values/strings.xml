@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">G8 Chat</string>
+    <string name="new_chat">새 대화</string>
+    <string name="hint">메시지</string>
+    <string name="send">보내기</string>
+    <string name="stop">중단</string>
+</resources>

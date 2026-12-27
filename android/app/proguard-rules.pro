@@ -1,0 +1,1 @@
+-keep class local.g8.chat.Engine { *; }
